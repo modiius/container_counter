@@ -20,5 +20,5 @@ pixi install
 Run the tiling-server / web-application:
 
 ```bash
-pixi run server
+pixi run serve
 ```
